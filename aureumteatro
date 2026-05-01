@@ -1,0 +1,217 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: rgb(0, 0, 0);
+    color: rgb(0, 0, 0);
+    font-size: 22px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.todo {
+    margin: 0 auto;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(5, 5, 5);
+    max-width: 1200px;
+    margin: auto;
+    padding-top: 40px;
+    padding-right: 70px;
+    padding-bottom: 40px;
+    padding-left: 70px;
+    padding: 40px 70px 40px 70px;
+    padding: 40px 70px;
+}
+
+.header {
+    background: #c62828;
+    display: flex;
+    align-items: center;
+    padding: 15px 90px;
+}
+
+.logo img {
+    height: 90px;
+}
+
+nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 80px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.inicio {
+    background: url("../img/3.jpg") center/cover no-repeat;
+    padding: 100px 20px;
+    text-align: center;
+    border-top: 15px solid black;
+}
+
+.inicio-texto h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.inicio-texto p {
+    max-width: 600px;
+    margin: 10px auto;
+    font-size: 18px;
+}
+
+.contador {
+    border-top: 15px solid black;
+    background: #c62828;
+    text-align: center;
+    padding: 15px 90px;
+}
+
+.contador h2 {
+    margin-bottom: 20px;
+}
+
+.contador img {
+    height: 200px;
+}
+
+.programacion {
+    border-top: 15px solid black;
+    padding: 10px;
+    text-align: center;
+    background: #c62828;
+}
+
+.evento {
+    background: #c62828;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.fecha {
+    font-size: 40px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.info {
+    flex: 1;
+}
+
+.evento img {
+    width: 220px;
+    height: auto;
+}
+
+.artistas {
+    display: flex;
+    background: #c62828;
+    margin: 10px;
+}
+
+.artistas-img img {
+    width: 350px;
+    height: 100%;
+    object-fit: cover;
+}
+
+.artistas-info {
+    padding: 30px;
+}
+
+.logistica {
+    padding: 10px;
+    background: #c62828;
+    text-align: center;
+}
+
+.logistica-contenido {
+    display: flex;
+    gap: 30px;
+    margin: o 40px;
+    background: #c62828;
+    padding: 10px;
+    border-top: 15px solid black;
+}
+
+.logistica-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.logistica-texto div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logistica-texto h2 {
+    margin-bottom: 20px;
+}
+
+.logistica-texto img {
+    width: 60px;
+    margin-right: 10px;
+}
+
+.logistica-texto p {
+    margin-bottom: 15px;
+}
+
+.logistica-img img {
+    width: 550px;
+}
+
+.final {
+    background: #c62828;
+    text-align: center;
+    padding: 25px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+@media (max-width: 768px) {
+    .contador {
+        padding: 15px;
+    }
+
+    .contador img {
+        width: 100%;
+
+    }
+
+    .evento,
+    .logistica-contenido {
+        flex-direction: column;
+    }
+
+    .logistica-img img {
+        width: 100%;
+    }
+
+    .artistas-img{
+        width: auto;
+    }
+
+    .artistas{
+         flex-direction: column;
+    }
+
+}
